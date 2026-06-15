@@ -3,8 +3,8 @@
   "private": true,
   "description": "Marketing + support site for Fog of Dog (fogofdog.com)",
   "scripts": {
-    "dev": "npx http-server public",
-    "start": "npx http-server public",
+    "dev": "http-server public",
+    "start": "http-server public",
     "build": "echo 'Static site assets live in public/'",
     "type-check": "echo 'No TypeScript'",
     "deploy": "wrangler deploy",
@@ -14,6 +14,7 @@
     "deploy:app:logs": "bash scripts/deploy_app.sh --logs"
   },
   "devDependencies": {
+    "http-server": "^14.1.1",
     "wrangler": "^4.94.0"
   }
 }

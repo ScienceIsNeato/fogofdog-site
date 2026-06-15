@@ -28,7 +28,12 @@ repo_root() {
 }
 
 dir_hash() {
-  printf '%s' "$1" | shasum -a 256 | awk '{print substr($1, 1, 12)}'
+  # shasum on macOS, sha256sum on Linux — support both.
+  if command -v shasum >/dev/null 2>&1; then
+    printf '%s' "$1" | shasum -a 256 | awk '{print substr($1, 1, 12)}'
+  else
+    printf '%s' "$1" | sha256sum | awk '{print substr($1, 1, 12)}'
+  fi
 }
 
 lockfile_for() {
@@ -176,7 +181,7 @@ find_free_port() {
     used_ports="$used_ports $(jq_field "$data" "wranglerPort")"
   done
 
-  while (( port < PORT_RANGE_END )); do
+  while (( port <= PORT_RANGE_END )); do
     if echo "$used_ports" | grep -qw "$port"; then
       port=$((port + 2))
       continue
@@ -262,7 +267,8 @@ ensure_prerequisites() {
   require_command node
   require_command npm
   require_command screen
-  require_command shasum
+  # dir_hash falls back to sha256sum when shasum is absent (Linux), so neither
+  # is a hard requirement on its own.
 }
 
 ACTION="deploy"
