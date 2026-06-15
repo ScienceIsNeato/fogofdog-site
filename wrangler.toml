@@ -1,0 +1,13 @@
+name = "fogofdog-website"
+compatibility_date = "2026-06-01"
+
+[assets]
+directory = "public"
+
+[[routes]]
+pattern = "fogofdog.com"
+custom_domain = true
+
+[[routes]]
+pattern = "www.fogofdog.com"
+custom_domain = true
