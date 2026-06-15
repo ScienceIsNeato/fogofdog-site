@@ -36,10 +36,7 @@
     "image": "https://fogofdog.com/assets/og-image.png",
     "author": { "@type": "Person", "name": "William Martin" },
     "offers": { "@type": "Offer", "price": "4.99", "priceCurrency": "USD" },
-    "downloadUrl": [
-      "https://apps.apple.com/us/app/fogofdog/id6746749233",
-      "https://play.google.com/store/apps/details?id=com.fogofdog.app"
-    ]
+    "downloadUrl": "https://apps.apple.com/us/app/fogofdog/id6746749233"
   }
   </script>
 
@@ -68,6 +65,8 @@
     a:hover { text-decoration:underline; }
     .wrap { max-width:1040px; margin:0 auto; padding:0 22px; }
     .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+    .sr-only:focus { position:fixed; top:12px; left:12px; width:auto; height:auto; clip:auto; overflow:visible; background:var(--accent); color:#fff; padding:10px 16px; border-radius:10px; z-index:100; font-weight:600; }
+    #get:focus { outline:none; }
 
     nav { display:flex; align-items:center; justify-content:space-between; padding:20px 0; }
     .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:17px; }
@@ -89,6 +88,7 @@
     .badge .b-top { font-size:10px; line-height:1; opacity:0.82; text-transform:uppercase; letter-spacing:0.5px; }
     .badge .b-main { font-size:18px; font-weight:600; line-height:1.15; }
     .price-note { margin:15px 0 0; color:var(--muted); font-size:13.5px; }
+    .badge-soon { display:inline-flex; align-items:center; justify-content:center; padding:11px 18px; border-radius:13px; background:transparent; border:1px dashed var(--line); color:var(--muted); font-size:13.5px; min-width:172px; }
     .hero-art { position:relative; text-align:center; }
     .hero-art img { width:264px; max-width:78%; border-radius:30px; border:1px solid var(--line); box-shadow:0 30px 70px rgba(0,0,0,0.55); }
     .hero-glow { position:absolute; inset:auto 0 -10% 0; height:60%; background:radial-gradient(closest-side, var(--accent-soft), transparent); filter:blur(8px); z-index:-1; }
@@ -151,15 +151,18 @@
         <p class="eyebrow">GPS Fog of War for Dog Walks</p>
         <h1>The world starts hidden. Your walks reveal it.</h1>
         <p class="lede">Fog of Dog turns every dog walk into a fog-of-war map. Step outside and the fog clears around you — building a personal map of everywhere you and your dog have explored together.</p>
-        <div class="badges" id="get">
+        <div class="badges" id="get" tabindex="-1">
           <a class="badge" href="https://apps.apple.com/us/app/fogofdog/id6746749233" aria-label="Download Fog of Dog on the App Store">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.36 12.84c.02 2.5 2.18 3.33 2.2 3.34-.02.06-.34 1.18-1.13 2.33-.68 1-1.39 2-2.51 2.02-1.1.02-1.45-.65-2.71-.65-1.26 0-1.65.63-2.69.67-1.08.04-1.9-1.08-2.59-2.08-1.41-2.04-2.49-5.76-1.04-8.28.72-1.25 2-2.04 3.4-2.06 1.06-.02 2.06.71 2.71.71.65 0 1.87-.88 3.15-.75.54.02 2.05.22 3.02 1.64-.08.05-1.8 1.05-1.78 3.14zM14.3 5.7c.57-.7.96-1.66.85-2.62-.83.03-1.83.55-2.42 1.24-.53.61-1 1.6-.87 2.54.92.07 1.87-.47 2.44-1.16z"/></svg>
             <span><span class="b-top">Download on the</span><br><span class="b-main">App Store</span></span>
           </a>
+<!-- Google Play badge hidden until the listing is publicly reachable. Re-enable when it returns 200.
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.fogofdog.app" aria-label="Get Fog of Dog on Google Play">
             <svg width="20" height="22" viewBox="0 0 512 512" aria-hidden="true"><path fill="#34A853" d="M48 472V40l248 216z"/><path fill="#4285F4" d="M48 40l248 216 64-56-56-32z"/><path fill="#FBBC04" d="M360 200l72 40c30 17 30 47 0 64l-72 40-72-72z"/><path fill="#EA4335" d="M48 472l248-216 64 56-56 32z"/></svg>
             <span><span class="b-top">Get it on</span><br><span class="b-main">Google Play</span></span>
           </a>
+          -->
+          <span class="badge-soon">Android coming soon</span>
         </div>
         <p class="price-note">$4.99 · one-time purchase — no subscriptions, no ads.</p>
       </div>
@@ -212,16 +215,19 @@
     <section>
       <div class="cta-final">
         <h2>How much of your neighborhood have you really explored?</h2>
-        <p>Find out. A one-time $4.99 on iPhone and Android.</p>
+        <p>Find out. A one-time $4.99 on the App Store — Android coming soon.</p>
         <div class="badges">
           <a class="badge" href="https://apps.apple.com/us/app/fogofdog/id6746749233" aria-label="Download Fog of Dog on the App Store">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.36 12.84c.02 2.5 2.18 3.33 2.2 3.34-.02.06-.34 1.18-1.13 2.33-.68 1-1.39 2-2.51 2.02-1.1.02-1.45-.65-2.71-.65-1.26 0-1.65.63-2.69.67-1.08.04-1.9-1.08-2.59-2.08-1.41-2.04-2.49-5.76-1.04-8.28.72-1.25 2-2.04 3.4-2.06 1.06-.02 2.06.71 2.71.71.65 0 1.87-.88 3.15-.75.54.02 2.05.22 3.02 1.64-.08.05-1.8 1.05-1.78 3.14zM14.3 5.7c.57-.7.96-1.66.85-2.62-.83.03-1.83.55-2.42 1.24-.53.61-1 1.6-.87 2.54.92.07 1.87-.47 2.44-1.16z"/></svg>
             <span><span class="b-top">Download on the</span><br><span class="b-main">App Store</span></span>
           </a>
+<!-- Google Play badge hidden until the listing is publicly reachable. Re-enable when it returns 200.
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.fogofdog.app" aria-label="Get Fog of Dog on Google Play">
             <svg width="20" height="22" viewBox="0 0 512 512" aria-hidden="true"><path fill="#34A853" d="M48 472V40l248 216z"/><path fill="#4285F4" d="M48 40l248 216 64-56-56-32z"/><path fill="#FBBC04" d="M360 200l72 40c30 17 30 47 0 64l-72 40-72-72z"/><path fill="#EA4335" d="M48 472l248-216 64 56-56 32z"/></svg>
             <span><span class="b-top">Get it on</span><br><span class="b-main">Google Play</span></span>
           </a>
+          -->
+          <span class="badge-soon">Android coming soon</span>
         </div>
       </div>
     </section>
