@@ -1,0 +1,32 @@
+# Fog of Dog
+
+> A GPS fog-of-war exploration game for dog walks, on iPhone (Android coming soon). Your map of the real world starts hidden under fog; every walk you take clears the fog around your path and permanently reveals the streets you've explored. A one-time $4.99 — no subscriptions, no ads, no accounts.
+
+Fog of Dog turns the ordinary dog walk into a game of exploration. Open the app, head out, and the fog lifts around wherever you go — building a personal map of everywhere you and your dog have been together. Explored areas stay revealed forever, so your territory grows over weeks and months.
+
+## How it works
+- Walk with the app open (or your phone in your pocket — background tracking keeps clearing the fog).
+- The fog lifts around your GPS path, revealing the real map beneath.
+- Explored streets stay revealed permanently; your cumulative territory grows across every walk.
+
+## Features
+- GPS fog-of-war map of your actual neighborhood
+- Pawprint trails marking your current trek
+- Visual effects and map skins for a more game-like look and feel
+- In-app nudges toward streets you haven't explored yet
+- Background location tracking (phone-in-pocket friendly)
+- Cumulative stats: distance travelled, area revealed, exploration time
+- Battery-smart modes (Balanced, High Accuracy, Battery Saver)
+- Private and ad-free: location and history stay on your device
+
+## Links
+- Home: https://fogofdog.com/
+- App Store: https://apps.apple.com/us/app/fogofdog/id6746749233
+- Support: https://fogofdog.com/support.html
+- Privacy: https://fogofdog.com/privacy.html
+
+## Details
+- Platform: iOS (iPhone). Android coming soon.
+- Price: $4.99 USD, one-time purchase.
+- Category: Lifestyle / Navigation.
+- Maker: William Martin.

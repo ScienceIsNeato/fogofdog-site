@@ -1,0 +1,20 @@
+{
+  "name": "fogofdog-website",
+  "private": true,
+  "description": "Marketing + support site for Fog of Dog (fogofdog.com)",
+  "scripts": {
+    "dev": "http-server public",
+    "start": "http-server public",
+    "build": "echo 'Static site assets live in public/'",
+    "type-check": "echo 'No TypeScript'",
+    "deploy": "wrangler deploy",
+    "deploy:app": "bash scripts/deploy_app.sh",
+    "deploy:app:status": "bash scripts/deploy_app.sh --status",
+    "deploy:app:stop": "bash scripts/deploy_app.sh --stop",
+    "deploy:app:logs": "bash scripts/deploy_app.sh --logs"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "wrangler": "^4.94.0"
+  }
+}
