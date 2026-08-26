@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Fog of Dog — GPS Fog of War for Dog Walks</title>
-  <meta name="description" content="Turn your dog walks into a fog-of-war exploration game. The world starts hidden — every walk clears the fog and reveals more of your personal map. A one-time $4.99 on the App Store." />
-  <meta name="keywords" content="dog walk app, GPS fog of war, fog of war map, exploration game, dog walking game, dog walking tracker, neighborhood explorer, walking map, GPS exploration, dog walk tracker, map skins" />
+  <title>Fog of Dog — Dog Walking App with a Fog-of-War Map</title>
+  <meta name="description" content="A dog walking app that turns your neighborhood into a fog-of-war map. Streets stay hidden until you walk them, then stay revealed for good. iPhone and Android — $4.99 once, no subscription, no ads." />
+  <meta name="keywords" content="dog walking app, explore my neighborhood, fog of war map, walking exploration app, app that maps where you have walked, dog walk tracker, neighborhood explorer, GPS walking game, walk tracking app, dog walking game, exploration app for walkers, android dog walking app" />
   <meta name="author" content="William Martin" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://fogofdog.com/" />
@@ -17,16 +17,16 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Fog of Dog" />
   <meta property="og:url" content="https://fogofdog.com/" />
-  <meta property="og:title" content="Fog of Dog — GPS Fog of War for Dog Walks" />
-  <meta property="og:description" content="The world starts hidden. Every dog walk clears the fog and reveals more of your personal map." />
+  <meta property="og:title" content="Fog of Dog — Dog Walking App with a Fog-of-War Map" />
+  <meta property="og:description" content="The world starts hidden. Every dog walk clears the fog and reveals more of your personal map. On iPhone and Android." />
   <meta property="og:image" content="https://fogofdog.com/assets/og-image.png" />
   <meta property="og:image:alt" content="Fog of Dog — a map being revealed from under fog" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="500" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Fog of Dog — GPS Fog of War for Dog Walks" />
-  <meta name="twitter:description" content="The world starts hidden. Every dog walk clears the fog and reveals more of your personal map." />
+  <meta name="twitter:title" content="Fog of Dog — Dog Walking App with a Fog-of-War Map" />
+  <meta name="twitter:description" content="The world starts hidden. Every dog walk clears the fog and reveals more of your personal map. On iPhone and Android." />
   <meta name="twitter:image" content="https://fogofdog.com/assets/og-image.png" />
 
   <script type="application/ld+json">
@@ -34,14 +34,17 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "Fog of Dog",
-    "operatingSystem": "iOS",
+    "operatingSystem": "iOS, Android",
     "applicationCategory": "LifestyleApplication",
     "description": "A GPS fog-of-war exploration game for dog walkers. The world starts hidden under fog; every walk you take clears the fog and reveals more of your personal map.",
     "url": "https://fogofdog.com/",
     "image": "https://fogofdog.com/assets/og-image.png",
     "author": { "@type": "Person", "name": "William Martin" },
     "offers": { "@type": "Offer", "price": "4.99", "priceCurrency": "USD" },
-    "downloadUrl": "https://apps.apple.com/us/app/fogofdog/id6746749233"
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/fogofdog/id6746749233",
+      "https://play.google.com/store/apps/details?id=com.fogofdog.app"
+    ]
   }
   </script>
 
@@ -92,6 +95,13 @@
     .badge svg { flex:0 0 auto; }
     .badge .b-top { font-size:10px; line-height:1; opacity:0.82; text-transform:uppercase; letter-spacing:0.5px; }
     .badge .b-main { font-size:18px; font-weight:600; line-height:1.15; }
+    .faq { max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:10px; }
+    .faq-item { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px 20px; }
+    .faq-item summary { cursor:pointer; font-weight:600; font-size:16.5px; list-style:none; }
+    .faq-item summary::-webkit-details-marker { display:none; }
+    .faq-item summary::after { content:'+'; float:right; color:var(--muted); font-weight:400; }
+    .faq-item[open] summary::after { content:'\2013'; }
+    .faq-item p { margin:12px 0 0; color:var(--muted); font-size:15.5px; line-height:1.65; }
     .price-note { margin:15px 0 0; color:var(--muted); font-size:13.5px; }
     .badge-soon { display:inline-flex; align-items:center; justify-content:center; padding:11px 18px; border-radius:13px; background:transparent; border:1px dashed var(--line); color:var(--muted); font-size:13.5px; min-width:172px; }
     .hero-art { position:relative; text-align:center; }
@@ -141,6 +151,86 @@
       section { padding:40px 0; }
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Fog of Dog?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fog of Dog is a dog walking app that turns your neighborhood into a fog-of-war map. Every street starts hidden under fog. When you walk somewhere, the fog clears around your route and stays cleared, so your map fills in over weeks and months of ordinary walks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an app that shows me which streets I've already walked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is exactly what Fog of Dog does. It keeps a permanent record of everywhere you have walked, drawn directly onto a real map — cleared areas stay revealed, and everything you have never visited stays under fog."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to do anything while I'm walking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Start a walk and put your phone away. Fog of Dog tracks your route in the background with the screen off and the phone in your pocket, and clears the fog as you go."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I explore more of my neighborhood?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The app nudges you toward nearby streets you have not walked yet, so there is always somewhere new within a block or two. Most people find they have been repeating the same three routes for years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Fog of Dog available on Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Fog of Dog is available on Google Play for Android and on the App Store for iPhone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Fog of Dog cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a one-time purchase of $4.99. There is no subscription, no advertising, and no in-app purchases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my location data private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Your location history and explored map stay on your device. There are no accounts, no ads, and no advertising trackers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a dog to use it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Fog of Dog works for any walking, running or cycling — the dog is optional, though the app is built around the rhythm of a daily walk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it drain my battery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can choose between Balanced, High Accuracy and Battery Saver tracking modes, so you can trade GPS precision against battery life on longer walks."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="sr-only" href="#get">Skip to download</a>
@@ -161,13 +251,10 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.36 12.84c.02 2.5 2.18 3.33 2.2 3.34-.02.06-.34 1.18-1.13 2.33-.68 1-1.39 2-2.51 2.02-1.1.02-1.45-.65-2.71-.65-1.26 0-1.65.63-2.69.67-1.08.04-1.9-1.08-2.59-2.08-1.41-2.04-2.49-5.76-1.04-8.28.72-1.25 2-2.04 3.4-2.06 1.06-.02 2.06.71 2.71.71.65 0 1.87-.88 3.15-.75.54.02 2.05.22 3.02 1.64-.08.05-1.8 1.05-1.78 3.14zM14.3 5.7c.57-.7.96-1.66.85-2.62-.83.03-1.83.55-2.42 1.24-.53.61-1 1.6-.87 2.54.92.07 1.87-.47 2.44-1.16z"/></svg>
             <span><span class="b-top">Download on the</span><br><span class="b-main">App Store</span></span>
           </a>
-<!-- Google Play badge hidden until the listing is publicly reachable. Re-enable when it returns 200.
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.fogofdog.app" aria-label="Get Fog of Dog on Google Play">
             <svg width="20" height="22" viewBox="0 0 512 512" aria-hidden="true"><path fill="#34A853" d="M48 472V40l248 216z"/><path fill="#4285F4" d="M48 40l248 216 64-56-56-32z"/><path fill="#FBBC04" d="M360 200l72 40c30 17 30 47 0 64l-72 40-72-72z"/><path fill="#EA4335" d="M48 472l248-216 64 56-56 32z"/></svg>
             <span><span class="b-top">Get it on</span><br><span class="b-main">Google Play</span></span>
           </a>
-          -->
-          <span class="badge-soon">Android coming soon</span>
         </div>
         <p class="price-note">$4.99 · one-time purchase — no subscriptions, no ads.</p>
       </div>
@@ -220,20 +307,35 @@
     <section>
       <div class="cta-final">
         <h2>How much of your neighborhood have you really explored?</h2>
-        <p>Find out. A one-time $4.99 on the App Store — Android coming soon.</p>
+        <p>Find out. A one-time $4.99 on the App&nbsp;Store or Google&nbsp;Play — no subscription, no ads.</p>
         <div class="badges">
           <a class="badge" href="https://apps.apple.com/us/app/fogofdog/id6746749233" aria-label="Download Fog of Dog on the App Store">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.36 12.84c.02 2.5 2.18 3.33 2.2 3.34-.02.06-.34 1.18-1.13 2.33-.68 1-1.39 2-2.51 2.02-1.1.02-1.45-.65-2.71-.65-1.26 0-1.65.63-2.69.67-1.08.04-1.9-1.08-2.59-2.08-1.41-2.04-2.49-5.76-1.04-8.28.72-1.25 2-2.04 3.4-2.06 1.06-.02 2.06.71 2.71.71.65 0 1.87-.88 3.15-.75.54.02 2.05.22 3.02 1.64-.08.05-1.8 1.05-1.78 3.14zM14.3 5.7c.57-.7.96-1.66.85-2.62-.83.03-1.83.55-2.42 1.24-.53.61-1 1.6-.87 2.54.92.07 1.87-.47 2.44-1.16z"/></svg>
             <span><span class="b-top">Download on the</span><br><span class="b-main">App Store</span></span>
           </a>
-<!-- Google Play badge hidden until the listing is publicly reachable. Re-enable when it returns 200.
           <a class="badge" href="https://play.google.com/store/apps/details?id=com.fogofdog.app" aria-label="Get Fog of Dog on Google Play">
             <svg width="20" height="22" viewBox="0 0 512 512" aria-hidden="true"><path fill="#34A853" d="M48 472V40l248 216z"/><path fill="#4285F4" d="M48 40l248 216 64-56-56-32z"/><path fill="#FBBC04" d="M360 200l72 40c30 17 30 47 0 64l-72 40-72-72z"/><path fill="#EA4335" d="M48 472l248-216 64 56-56 32z"/></svg>
             <span><span class="b-top">Get it on</span><br><span class="b-main">Google Play</span></span>
           </a>
-          -->
-          <span class="badge-soon">Android coming soon</span>
         </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="section-head">
+        <h2>Questions people ask</h2>
+        <p>Everything worth knowing before your next walk.</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item"><summary>What is Fog of Dog?</summary><p>Fog of Dog is a dog walking app that turns your neighborhood into a fog-of-war map. Every street starts hidden under fog. When you walk somewhere, the fog clears around your route and stays cleared, so your map fills in over weeks and months of ordinary walks.</p></details>
+        <details class="faq-item"><summary>Is there an app that shows me which streets I&#x27;ve already walked?</summary><p>That is exactly what Fog of Dog does. It keeps a permanent record of everywhere you have walked, drawn directly onto a real map — cleared areas stay revealed, and everything you have never visited stays under fog.</p></details>
+        <details class="faq-item"><summary>Do I have to do anything while I&#x27;m walking?</summary><p>No. Start a walk and put your phone away. Fog of Dog tracks your route in the background with the screen off and the phone in your pocket, and clears the fog as you go.</p></details>
+        <details class="faq-item"><summary>How do I explore more of my neighborhood?</summary><p>The app nudges you toward nearby streets you have not walked yet, so there is always somewhere new within a block or two. Most people find they have been repeating the same three routes for years.</p></details>
+        <details class="faq-item"><summary>Is Fog of Dog available on Android?</summary><p>Yes. Fog of Dog is available on Google Play for Android and on the App Store for iPhone.</p></details>
+        <details class="faq-item"><summary>How much does Fog of Dog cost?</summary><p>It is a one-time purchase of $4.99. There is no subscription, no advertising, and no in-app purchases.</p></details>
+        <details class="faq-item"><summary>Is my location data private?</summary><p>Yes. Your location history and explored map stay on your device. There are no accounts, no ads, and no advertising trackers.</p></details>
+        <details class="faq-item"><summary>Do I need a dog to use it?</summary><p>No. Fog of Dog works for any walking, running or cycling — the dog is optional, though the app is built around the rhythm of a daily walk.</p></details>
+        <details class="faq-item"><summary>Will it drain my battery?</summary><p>You can choose between Balanced, High Accuracy and Battery Saver tracking modes, so you can trade GPS precision against battery life on longer walks.</p></details>
       </div>
     </section>
 

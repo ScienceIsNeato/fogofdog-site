@@ -1,4 +1,55 @@
+# Fog of Dog — https://fogofdog.com
+# Everything here is public marketing copy. Crawl it.
+
 User-agent: *
+Allow: /
+
+# AI assistants and answer engines are named explicitly, not because "*" would
+# block them, but because several of these treat an explicit token as the
+# signal for whether their *training* and *live retrieval* may use a site.
+# Being findable when someone asks an assistant "what app maps the streets
+# I've walked?" is the whole point, so all of them are welcomed by name.
+
+# OpenAI: search crawler, live user fetches, and training
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: GPTBot
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Google AI surfaces (AI Overviews / Gemini grounding)
+User-agent: Google-Extended
+Allow: /
+
+# Apple Intelligence / Siri
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta AI, Amazon, Common Crawl (feeds many models)
+User-agent: meta-externalagent
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://fogofdog.com/sitemap.xml
