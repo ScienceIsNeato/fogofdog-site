@@ -130,6 +130,9 @@
     .shots img { width:100%; max-width:300px; border-radius:24px; border:1px solid var(--line); box-shadow:0 20px 50px rgba(0,0,0,0.5); }
     .shots figcaption { color:var(--muted); font-size:14px; margin-top:14px; }
 
+    .video-frame { margin:0 auto; max-width:760px; border-radius:20px; overflow:hidden; border:1px solid var(--line); box-shadow:0 26px 64px rgba(0,0,0,0.6); line-height:0; }
+    .video-frame video { width:100%; height:auto; display:block; }
+
     .cta-final { text-align:center; background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:46px 24px; }
     .cta-final h2 { font-size:28px; margin:0 0 10px; letter-spacing:-0.3px; }
     .cta-final p { color:var(--muted); margin:0 0 26px; font-size:17px; }
@@ -263,6 +266,18 @@
         <img src="assets/screenshots/fog.png" alt="Fog of Dog map with explored streets revealed from under black fog" width="264" loading="eager" />
       </div>
     </header>
+
+    <section>
+      <div class="section-head">
+        <h2>Watch the fog lift</h2>
+        <p>The world hidden, then revealed — one walk at a time.</p>
+      </div>
+      <figure class="video-frame">
+        <video autoplay muted loop playsinline poster="assets/dog-loop-poster.jpg" aria-label="A dog exploring a glowing map as the fog lifts">
+          <source src="assets/dog-loop.mp4" type="video/mp4" />
+        </video>
+      </figure>
+    </section>
 
     <section>
       <div class="section-head">
